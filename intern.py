@@ -1,0 +1,13 @@
+name=input("enter a name:")
+print(name)
+age = int(input("enter your age:"))
+print(age)
+city = input("enter your city name:")
+print(city)
+num1=int(input("enter the num1:"))
+num2=int(input("enter the num2:"))  
+sum=num1+num2
+print("the sum of:",sum)
+print(num1 % 2 == 0)
+print(num2 % 2 == 0)
+print(type(age))
